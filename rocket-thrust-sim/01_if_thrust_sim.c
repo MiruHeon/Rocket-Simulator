@@ -6,7 +6,7 @@
 #define KG 1.0
 #define CLIMBING_THRUST 12.0
 #define TARGET_HEIGHT 5.0
-#define SIM_TIME 10
+#define SIM_TIME 10 
 
 double calc_weight(double g, double kg) {
     return g * kg;
