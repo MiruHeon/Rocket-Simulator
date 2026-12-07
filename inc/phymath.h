@@ -35,7 +35,7 @@ double ave(double total, int items){
     return total / items;
 }
 
-double sort(double num){
+double sqrt(double num){
     double mid = num / 2;
     double i = 0.0;
     while(i <= mid){
