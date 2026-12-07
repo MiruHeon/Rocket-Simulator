@@ -8,7 +8,9 @@
 #define PI_2 1.57079632679489661923
 #define PI_4 0.78539816339744830962
 
-double square(double num, int squ_num){
+#define LIGHT 299792458.0
+
+static inline double square(double num, int squ_num){
     int rsqu_num = squ_num;
     double total = num;
     
@@ -28,14 +30,14 @@ double square(double num, int squ_num){
     return total;
 }
 
-double ave(double total, int items){
+static inline double ave(double total, int items){
     if(items == 0){
         return 0;
     }
     return total / items;
 }
 
-double sqrt(double num){
+static inline double sqrt(double num){
     double mid = num / 2;
     double i = 0.0;
     while(i <= mid){
@@ -47,34 +49,38 @@ double sqrt(double num){
     return 0;
 }
 
-double speed(double atime, double distance){
+static inline double speed(double atime, double distance){
     return distance / atime;
 }
 
-double velocity(double atime, double displacement){
+static inline double velocity(double atime, double displacement){
     return displacement / atime;
 }
 
-double accel(double atime, double velocity){
+static inline double accel(double atime, double velocity){
     return velocity / atime;
 }
 
-double v(double v0, double a, double t){
+static inline double v(double v0, double a, double t){
     return v0 + (a * t);
 }
 
-double s(double v0, double v, double t){
+static inline double s(double v0, double v, double t){
     return (v0*t) + (((v-v0) * t) / 2);
 }
 
-double f(double m, double a){
+static inline double f(double m, double a){
     return m * a;
 }
 
-double ek(double m, double v){
+static inline double ek(double m, double v){
     return ((m * (v * v)) / 2);
 }
 
-double ohm(double i, double r){
+static inline double ohm(double i, double r){
     return i * r;
+}
+
+static inline double emc(double m){ // return J, item kg
+    return m * (LIGHT * LIGHT);
 }
