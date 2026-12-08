@@ -49,6 +49,8 @@ static inline double sqrt(double num){
     return 0;
 }
 
+// MADE BY YOUSOL
+
 static inline double speed(double atime, double distance){
     return distance / atime;
 }
